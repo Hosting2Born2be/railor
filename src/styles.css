@@ -1,0 +1,135 @@
+:root {
+  color: #1a1919;
+  background: #b2cce7;
+  font-family: 'Figtree', sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
+
+.holding-page {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  overflow: hidden;
+  background: #b2cce7;
+  padding: 32px 24px;
+}
+
+.holding-page__bg {
+  position: absolute;
+  inset: 7.13% 19.44% 7.03% 19.51%;
+  pointer-events: none;
+}
+
+.holding-page__bg img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.holding-page__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: min(455px, 100%);
+  flex-direction: column;
+  align-items: center;
+  gap: 105px;
+  transform: translateY(1px);
+}
+
+.holding-page__brand-block {
+  display: flex;
+  width: min(412px, 100%);
+  flex-direction: column;
+  align-items: center;
+  gap: 11px;
+}
+
+.holding-page__logo {
+  width: min(412px, 100%);
+  height: auto;
+  display: block;
+}
+
+.holding-page__eyebrow {
+  margin: 0;
+  width: 100%;
+  color: rgba(0, 0, 0, 0.5);
+  text-align: center;
+  font-size: 12px;
+  line-height: normal;
+}
+
+.holding-page__message {
+  margin: 0;
+  width: 100%;
+  color: #000;
+  text-align: center;
+  font-size: 20px;
+  line-height: normal;
+}
+
+.holding-page__message span {
+  display: block;
+}
+
+.holding-page__message a {
+  text-decoration: underline;
+  text-underline-offset: 1px;
+}
+
+@media (max-width: 900px) {
+  .holding-page__bg {
+    inset: 50%;
+    width: min(92vw, 640px);
+    height: min(92vw, 640px);
+    transform: translate(-50%, -50%);
+  }
+}
+
+@media (max-width: 640px) {
+  .holding-page {
+    padding: 24px 20px;
+  }
+
+  .holding-page__content {
+    gap: 56px;
+    width: min(455px, 100%);
+  }
+
+  .holding-page__brand-block {
+    gap: 14px;
+  }
+
+  .holding-page__eyebrow {
+    font-size: 11px;
+  }
+
+  .holding-page__message {
+    font-size: 18px;
+    line-height: 1.35;
+  }
+}
