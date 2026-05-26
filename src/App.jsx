@@ -18,7 +18,7 @@ export default function App() {
           />
 
           <p className="holding-page__eyebrow">
-            Railor is a Global B2B Payments Fintech with Partnership Bank DNA —
+            Railor is a Global B2B Payments Fintech with Partnership Bank DNA — <br />
             built for ambitious businesses that move money across borders.
           </p>
         </header>

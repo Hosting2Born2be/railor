@@ -44,16 +44,17 @@ a {
 }
 
 .holding-page__bg img {
-  width: 100%;
+  width: auto;
   height: 100%;
   display: block;
+  aspect-ratio: 1 / 1;
+  margin: auto;
 }
 
 .holding-page__content {
   position: relative;
   z-index: 1;
   display: flex;
-  width: min(455px, 100%);
   flex-direction: column;
   align-items: center;
   gap: 105px;
@@ -117,7 +118,6 @@ a {
 
   .holding-page__content {
     gap: 56px;
-    width: min(455px, 100%);
   }
 
   .holding-page__brand-block {
